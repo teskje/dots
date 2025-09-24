@@ -14,7 +14,11 @@ return {
     dependencies = {
       { 'nvim-tree/nvim-web-devicons', opts = {} },
     },
-    opts = {},
+    opts = {
+      keymaps = {
+        ["ya"] = { "actions.yank_entry", mode = "n" },
+      },
+    },
     keys = {
       { '-', '<cmd>Oil<cr>' },
     }

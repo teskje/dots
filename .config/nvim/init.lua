@@ -18,7 +18,11 @@ vim.opt.scrolloff = 1
 vim.opt.sidescrolloff = 5
 
 vim.opt.clipboard = 'unnamed'
+
+vim.opt.spell = true
 vim.opt.spelllang = 'en'
+vim.opt.spellcapcheck = ''
+vim.opt.spelloptions = 'camel'
 
 vim.api.nvim_create_autocmd('FileType', {
   pattern = 'lua',

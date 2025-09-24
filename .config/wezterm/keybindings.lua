@@ -3,6 +3,8 @@ local A = wezterm.action
 local M = {}
 
 key_bindings = {
+  { mods = 'SHIFT', key = 'Return', action = A.SendString('\n') },
+
   -- navigation
   { mods = 'CMD', key = 'h', action = A.ActivatePaneDirection 'Left' },
   { mods = 'CMD', key = 'j', action = A.ActivatePaneDirection 'Down' },

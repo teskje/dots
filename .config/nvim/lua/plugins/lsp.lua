@@ -53,9 +53,9 @@ return {
     'neovim/nvim-lspconfig',
     config = function()
       local capabilities = require('blink.cmp').get_lsp_capabilities()
-      local lspconfig = require('lspconfig')
 
-      lspconfig.rust_analyzer.setup({
+      vim.lsp.enable('rust_analyzer')
+      vim.lsp.config('rust_analyzer', {
         capabilities = capabilities,
         settings = {
           ['rust-analyzer'] = {
