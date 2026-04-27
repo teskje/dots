@@ -67,6 +67,16 @@ return {
           }
         }
       })
+
+      vim.lsp.enable('ty')
+      vim.lsp.config('ty', {
+        capabilities = capabilities,
+      })
+
+      vim.lsp.enable('ruff')
+      vim.lsp.config('ruff', {
+        capabilities = capabilities,
+      })
     end,
   },
 }
