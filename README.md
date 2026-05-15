@@ -6,7 +6,7 @@ Based on https://www.atlassian.com/git/tutorials/dotfiles.
 
 ```shell
 alias dots='git --git-dir=$HOME/.dots/ --work-tree=$HOME'
-git clone --bare https://github.com/teskje/dots.git $HOME/.dots
+git clone --bare git@github.com:teskje/dots.git $HOME/.dots
 dots config --local status.showUntrackedFiles no
 dots checkout
 ```
