@@ -1,0 +1,24 @@
+theme = One Half Dark
+
+window-padding-x = 10
+window-padding-y = 5
+
+font-size = 13
+
+keybind = cmd+arrow_down=goto_split:down
+keybind = cmd+arrow_left=goto_split:left
+keybind = cmd+arrow_right=goto_split:right
+keybind = cmd+arrow_up=goto_split:up
+keybind = cmd+j=goto_split:down
+keybind = cmd+h=goto_split:left
+keybind = cmd+l=goto_split:right
+keybind = cmd+k=goto_split:up
+
+keybind = cmd+shift+arrow_down=new_split:down
+keybind = cmd+shift+arrow_left=new_split:left
+keybind = cmd+shift+arrow_right=new_split:right
+keybind = cmd+shift+arrow_up=new_split:up
+keybind = cmd+shift+j=new_split:down
+keybind = cmd+shift+h=new_split:left
+keybind = cmd+shift+l=new_split:right
+keybind = cmd+shift+k=new_split:up
