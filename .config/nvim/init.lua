@@ -35,5 +35,6 @@ vim.api.nvim_create_autocmd("FileType", {
 })
 
 require('config.autoread')
+require('config.copy_context')
 require('config.keys')
 require('config.lazy')
