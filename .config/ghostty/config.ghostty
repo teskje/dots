@@ -2,6 +2,7 @@ theme = One Half Dark
 
 window-padding-x = 10
 window-padding-y = 5
+window-padding-color = extend
 
 font-size = 13
 

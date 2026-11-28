@@ -1,6 +1,7 @@
 [user]
 name = Jan Teske
 email = jteske@posteo.net
+signingKey = /Users/jan/.ssh/id_ed25519.pub
 
 [alias]
 update = !git fetch upstream && git rebase upstream/$(git rev-parse --abbrev-ref HEAD) && git push
@@ -15,3 +16,8 @@ recurse = true
 
 [merge]
 conflictstyle = diff3
+
+[gpg]
+format = ssh
+[commit]
+gpgsign = true

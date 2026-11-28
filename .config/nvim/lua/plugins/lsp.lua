@@ -77,6 +77,21 @@ return {
       vim.lsp.config('ruff', {
         capabilities = capabilities,
       })
+
+      vim.lsp.enable('vtsls')
+      vim.lsp.config('vtsls', {
+        capabilities = capabilities,
+      })
+
+      vim.lsp.enable('gopls')
+      vim.lsp.config('gopls', {
+        capabilities = capabilities,
+      })
+
+      vim.lsp.enable('kotlin_language_server')
+      vim.lsp.config('kotlin_language_server', {
+        capabilities = capabilities,
+      })
     end,
   },
 }
