@@ -29,5 +29,10 @@ vim.api.nvim_create_autocmd('FileType', {
   command = 'setlocal shiftwidth=2 tabstop=2',
 })
 
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "go",
+  command = 'setlocal noexpandtab shiftwidth=4 tabstop=4',
+})
+
 require('config.keys')
 require('config.lazy')
