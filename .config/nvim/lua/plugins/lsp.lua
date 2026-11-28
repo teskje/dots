@@ -1,8 +1,9 @@
 vim.api.nvim_create_autocmd('LspAttach', {
-  callback = function()
-    vim.keymap.set('n', '<leader>p', vim.lsp.buf.format)
-    vim.keymap.set('n', '<leader>a', vim.lsp.buf.code_action)
-    vim.keymap.set('n', '<leader>r', vim.lsp.buf.rename)
+  callback = function(ev)
+    local opts = { buffer = ev.buf }
+    vim.keymap.set('n', '<leader>p', vim.lsp.buf.format, opts)
+    vim.keymap.set('n', '<leader>a', vim.lsp.buf.code_action, opts)
+    vim.keymap.set('n', '<leader>r', vim.lsp.buf.rename, opts)
   end,
 })
 
